@@ -121,15 +121,16 @@ button {
 }
 
 .section-4 {
-    padding: 100px 100px;
+    padding: 80px 150px;
     display: flex;
 }
 
 .section-4 .container {
     flex: 1;
     margin: 0;
-    padding: 50px 100px;
+    padding: 40px 80px;
     background-color: #3882F6;
+    border-radius: 12px;
 }
 
 .container {
