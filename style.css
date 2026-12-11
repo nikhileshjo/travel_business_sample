@@ -119,3 +119,37 @@ button {
     align-self: flex-end;
     font-weight: 700;
 }
+
+.section-4 {
+    padding: 100px 100px;
+    display: flex;
+}
+
+.section-4 .container {
+    flex: 1;
+    margin: 0;
+    padding: 50px 100px;
+    background-color: #3882F6;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    color: #F9FAF8;
+    align-items: center;
+}
+
+.section-4 button {
+    border: solid white 2px;
+    flex: none;
+    height: max-content;
+    width: max-content;
+}
+
+.footer {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: #1F2937;
+    text-align: center;
+    color: #F9FAF8;
+}
