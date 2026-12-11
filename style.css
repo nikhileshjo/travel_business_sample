@@ -96,3 +96,26 @@ button {
     border-radius: 12px;
     border: solid 2px #3882F6;
 }
+
+.section-3 {
+    background-color: #E5E7EB;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 200px;
+}
+
+.section-3 p {
+    margin-bottom: 0;
+    align-self: stretch;
+}
+
+.section-3 div {
+    align-self: flex-end;
+    font-weight: 700;
+}
